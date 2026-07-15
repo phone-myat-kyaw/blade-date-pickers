@@ -12,7 +12,6 @@ It supports dark mode out of the box and compiles directly with your application
 
 ## Preview
 
-```html
 <p align="center">
     <img
         src="docs/images/datepicker-preview.png"
@@ -25,7 +24,6 @@ It supports dark mode out of the box and compiles directly with your application
         width="450"
     />
 </p>
-```
 
 ---
 
