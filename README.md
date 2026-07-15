@@ -12,12 +12,18 @@ It supports dark mode out of the box and compiles directly with your application
 
 ## Preview
 
-*(Add your screenshots or GIFs here! You can save them in a `docs/images/` folder inside your repository and link them below)*
-
 ```html
 <p align="center">
-  <img src="docs/images/datepicker-preview.png" alt="Date Picker Preview" width="350">
-  <img src="docs/images/daterange-preview.png" alt="Date Range Picker Preview" width="450">
+    <img
+        src="docs/images/datepicker-preview.png"
+        alt="Date Picker Preview"
+        width="350"
+    />
+    <img
+        src="docs/images/daterange-preview.png"
+        alt="Date Range Picker Preview"
+        width="450"
+    />
 </p>
 ```
 
@@ -37,53 +43,56 @@ It supports dark mode out of the box and compiles directly with your application
 ## Installation
 
 1. Install the package via Composer:
-   ```bash
-   composer require phone-myat-kyaw/blade-date-pickers
-   ```
+
+    ```bash
+    composer require phone-myat-kyaw/blade-date-pickers
+    ```
 
 2. Add the vendor scanning path to your Tailwind configuration file (e.g. `tailwind.config.js` or `app.css` for Tailwind v4) so Tailwind compiles the picker styles:
-   
-   **For Tailwind CSS v4 (`app.css`):**
-   ```css
-   @source '../../vendor/phone-myat-kyaw/blade-date-pickers/resources/views/**/*.blade.php';
-   ```
 
-   **For Tailwind CSS v3 (`tailwind.config.js`):**
-   ```javascript
-   content: [
-       // ...
-       './vendor/phone-myat-kyaw/blade-date-pickers/resources/views/**/*.blade.php',
-   ]
-   ```
+    **For Tailwind CSS v4 (`app.css`):**
+
+    ```css
+    @source '../../vendor/phone-myat-kyaw/blade-date-pickers/resources/views/**/*.blade.php';
+    ```
+
+    **For Tailwind CSS v3 (`tailwind.config.js`):**
+
+    ```javascript
+    content: [
+        // ...
+        "./vendor/phone-myat-kyaw/blade-date-pickers/resources/views/**/*.blade.php",
+    ];
+    ```
 
 ---
 
 ## Usage
 
 ### 1. Single Date Picker
+
 A clean dropdown calendar popover for selecting a single date.
+
 ```html
-<x-date-picker 
-    name="birthday" 
-    placeholder="Select date of birth" 
-/>
+<x-date-picker name="birthday" placeholder="Select date of birth" />
 ```
 
 ### 2. Date Time Picker
+
 A hybrid calendar + typable time input box for selecting dates and exact times.
+
 ```html
-<x-datetime-picker 
-    name="appointment_at" 
-    placeholder="Choose date & time" 
-/>
+<x-datetime-picker name="appointment_at" placeholder="Choose date & time" />
 ```
 
 ### 3. Date Range Picker
+
 A range selection popover with presets list. Selecting custom range expands two-month side-by-side calendars.
+
 ```html
-<x-date-range-picker 
-    name="booking_range" 
-    placeholder="Select check-in & check-out dates" 
+<x-date-range-picker
+    name="booking_range"
+    placeholder="Select check-in & check-out dates"
 />
 ```
 
@@ -92,13 +101,17 @@ A range selection popover with presets list. Selecting custom range expands two-
 ## Customization
 
 ### Publish Views (Override Styles)
+
 If you want to modify the HTML layouts, change typography, or adjust colors, publish the component views:
+
 ```bash
 php artisan vendor:publish --tag=blade-date-pickers-views
 ```
+
 This copies the templates to `resources/views/vendor/blade-date-pickers/`. You can edit them freely; Laravel will load these published views instead of the vendor defaults.
 
-*Note: If you publish the views, update your Tailwind content configuration path to scan your local views folder:*
+_Note: If you publish the views, update your Tailwind content configuration path to scan your local views folder:_
+
 ```css
 @source '../views/vendor/blade-date-pickers/**/*.blade.php';
 ```
@@ -108,6 +121,7 @@ This copies the templates to `resources/views/vendor/blade-date-pickers/`. You c
 ## Component Attributes
 
 All picker components accept standard Laravel component properties:
+
 - `name` (required): The name of the form field.
 - `id` (optional): Defaults to the name.
 - `value` (optional): Prefilled database values (e.g. `2026-07-15` or `2026-07-15 12:00:00` or `2026-07-08 to 2026-07-15`).
@@ -126,14 +140,15 @@ They also accept parent attributes and event listeners (like `@change`) which ar
 This package can be tested using Laravel Testbench.
 
 1. Install development dependencies:
-   ```bash
-   composer install --dev
-   ```
+
+    ```bash
+    composer install --dev
+    ```
 
 2. Run the test suite:
-   ```bash
-   vendor/bin/phpunit
-   ```
+    ```bash
+    vendor/bin/phpunit
+    ```
 
 ---
 
