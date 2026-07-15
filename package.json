@@ -1,0 +1,15 @@
+{
+  "name": "blade-date-pickers-assets",
+  "private": true,
+  "description": "Asset bundler for Blade Date Pickers",
+  "scripts": {
+    "build": "esbuild resources/js/index.js --bundle --minify --outfile=resources/dist/blade-date-pickers.js"
+  },
+  "dependencies": {
+    "@floating-ui/dom": "^1.6.12",
+    "dayjs": "^1.11.10"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0"
+  }
+}
