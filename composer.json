@@ -1,6 +1,7 @@
 {
     "name": "phone-myat-kyaw/blade-date-pickers",
     "description": "Native Blade date, datetime, and date range pickers.",
+    "license": "MIT",
     "require": {
         "illuminate/support": "^10.0|^11.0|^12.0|^13.0"
     },
